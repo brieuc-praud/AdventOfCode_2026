@@ -1,3 +1,3 @@
 #!/usr/bin/env bash
 
-awk -f script.awk input
+awk -f script_1.awk input
